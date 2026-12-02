@@ -66,5 +66,5 @@ jobs:
       - if: steps.changes.outputs.docs == 'true'
         name: Deploy to GitHub Pages
         id: deployment
-        # https://github.com/actions/deploy-pages
-        uses: actions/deploy-pages@v4.0.5
+        # https://github.com/actions/deploy-pages/releases
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
