@@ -1,0 +1,11 @@
+Package: *
+Pin: release a=testing
+Pin-Priority: 100
+
+Package: shfmt
+Pin: release a=testing
+Pin-Priority: 990
+
+Package: yamllint
+Pin: release a=testing
+Pin-Priority: 990

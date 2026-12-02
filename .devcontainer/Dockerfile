@@ -11,6 +11,9 @@ FROM debian:trixie-20261123-slim
 
 SHELL ["/bin/bash", "-Eeuo", "pipefail", "-c"]
 
+COPY testing.list /etc/apt/sources.list.d/
+COPY testing.pref /etc/apt/preferences.d/
+
 # hadolint ignore=DL3008
 RUN export DEBIAN_FRONTEND=noninteractive \
   && apt-get update \
@@ -26,6 +29,8 @@ RUN export DEBIAN_FRONTEND=noninteractive \
     reuse \
     shellcheck \
     neovim \
+    shfmt \
+    yamllint \
 # clean up
   && apt-get --yes autoremove \
   && apt-get --yes clean \
