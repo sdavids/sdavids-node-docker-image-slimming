@@ -7,7 +7,7 @@
 # https://docs.docker.com/engine/reference/builder/
 
 # https://hub.docker.com/_/debian
-FROM debian:13.3-slim
+FROM debian:trixie-20261123-slim
 
 SHELL ["/bin/bash", "-Eeuo", "pipefail", "-c"]
 
