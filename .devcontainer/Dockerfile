@@ -42,6 +42,7 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     shellcheck \
     shfmt \
     sudo \
+    unzip \
     yamllint \
   && printf 'en_US.UTF-8 UTF-8\nde_DE.UTF-8 UTF-8\n' >/etc/locale.gen \
   && locale-gen \
@@ -52,7 +53,6 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
 
 ENV LANG=en_US.UTF-8
 ENV LC_ALL=en_US.UTF-8
-ENV SHELL /bin/bash
 
 USER ${USERNAME}
 
